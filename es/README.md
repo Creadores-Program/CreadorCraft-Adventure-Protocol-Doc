@@ -75,7 +75,7 @@ El ciclo de vida de la conexión y la secuencia de sincronización inicial entre
 | **`0x14`** | **`RemoveEntityDatapacket`** | Servidor $\rightarrow$ Cliente | Elimina o despawnea una entidad del mundo según su ID mundial. | 
 | **`0x15`** | **`BulkBlockUpdateDatapacket`** | Servidor $\rightarrow$ Cliente | Actualiza múltiples bloques de forma masiva mediante índices e IDs. | 
 | **`0x16`** | **`BlockUpdateDatapacket`** | Servidor $\rightarrow$ Cliente | Actualiza un solo bloque en el mundo por su índice. | 
-| **`0x16`** | **`SetItemHandDatapacket`** | Bidireccional | Cambia el índice activo (0–24) del ítem sostenido en la mano. | 
+| **`0x22`** | **`SetItemHandDatapacket`** | Bidireccional | Cambia el índice activo (0–24) del ítem sostenido en la mano. | 
 | **`0x17`** | **`SetItemByIndexDatapacket`** | Servidor $\rightarrow$ Cliente | Reemplaza una ranura de inventario específica por índice e ID de ítem. | 
 | **`0x18`** | **`InteractDatapacket`** | Cliente $\rightarrow$ Servidor | Transmite acciones de clic (Izquierdo/Derecho) sobre coordenadas del mundo o entidades. | 
 | **`0x19`** | **`SetSpeedDatapacket`** | Servidor $\rightarrow$ Cliente | Configura el multiplicador de velocidad de movimiento (`velocidad * 100`). | 
