@@ -5,4 +5,4 @@ El index es simplemente la posición del array de 0 a 24 en total de 25 ítems e
 
 | **Packet ID** | **Nombre** | **Tipo** | **Ejemplo** | **Notas** |
 | :--- | :--- | :--- | :--- | :--- |
-| 0x16 | Index | unsigned byte | 14 | Index del ítem en inventario |
+| 0x22 | Index | unsigned byte | 14 | Index del ítem en inventario |
